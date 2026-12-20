@@ -43,4 +43,4 @@ python3 -m http.server 8000
 
 ## Background
 
-This was my first game. I built it for the Introduction to Programming I module of my BSc Computer Science (University of London).
+This was my first game. I built it for the Introduction to Programming I module of my BSc Computer Science.
